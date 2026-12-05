@@ -1,5 +1,5 @@
 {
-  "bull_trap": false,
+  "bull_trap": true,
   "extreme_oversold": false,
   "sos_recession": false
 }
